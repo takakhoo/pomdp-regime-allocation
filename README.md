@@ -3,6 +3,8 @@
 ENGS 177, Dartmouth, Spring 2026. Dario Blanco Morales, Even Hogberget,
 Kyle David Ledda-Lewaren, and Taka Khoo. Instructor: Wesley Marrero.
 
+> **Follow-up:** this course project grew into [belief-band](https://github.com/takakhoo/belief-band), a solo study that tests regime switching in strict real time from 1926 to 2025, replicates the statistical jump model, and derives a cube-root no-trade band for acting on regime beliefs under trading costs ([paper](https://takakhoo.com/docs/belief-band-paper.pdf), [explorer](https://takakhoo.com/regimes)). This repository stays as the original team project.
+
 An offline research example: fit a Gaussian HMM to VIX and the Treasury term
 spread, filter regime beliefs, and choose equity/bond weights from a discrete
 reward table. **Not investment advice or a trading system.**
